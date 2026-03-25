@@ -1,0 +1,19 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.ChangeTracking;
+using System;
+using System.Collections.Generic;
+using System.Configuration;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace QuanLyQuanAn.Data
+{
+    public class LoaiMon
+    {
+        public int ID { get; set; }
+        public string TenLoai { get; set; }
+
+        public virtual ObservableCollectionListSource<MonAn> MonAn { get; } = new();
+    }
+}
